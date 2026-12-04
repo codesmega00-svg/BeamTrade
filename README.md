@@ -1,0 +1,2 @@
+# BeamTrade
+Trading agent infrastructure
